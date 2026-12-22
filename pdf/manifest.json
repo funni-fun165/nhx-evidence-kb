@@ -1,0 +1,168 @@
+{
+ "repo": "Lance-myk/Traditional-Chinese-Medicine-nihaisha",
+ "count": 18,
+ "items": [
+  {
+   "path": "1针灸/24本人纪系列针灸篇B5.pdf",
+   "name": "24本人纪系列针灸篇B5.pdf",
+   "subject": "1针灸",
+   "size": 52227059,
+   "pages": 240,
+   "has_text_layer": false,
+   "sha256": "2cebb05f0fcc69a9f5e8b41c3d1ee4b2b98ef5008f064c1ada5636d20110ef8f"
+  },
+  {
+   "path": "2神农本草经/24本人纪系列神农本草上册B5.pdf",
+   "name": "24本人纪系列神农本草上册B5.pdf",
+   "subject": "2神农本草经",
+   "size": 35320822,
+   "pages": 180,
+   "has_text_layer": true,
+   "sha256": "ac507846d04c6eb08b5090bef5f86d66e1e6ba25aa40ca6329b383f96216c37c"
+  },
+  {
+   "path": "2神农本草经/24本人纪系列神农本草下册B5.pdf",
+   "name": "24本人纪系列神农本草下册B5.pdf",
+   "subject": "2神农本草经",
+   "size": 36770122,
+   "pages": 182,
+   "has_text_layer": false,
+   "sha256": "0036255f7c16d28794f58d34e8d17c6de2d8acc4df3545162dd87620e5ed55f7"
+  },
+  {
+   "path": "2神农本草经/24本人纪系列神农本草注解B5.pdf",
+   "name": "24本人纪系列神农本草注解B5.pdf",
+   "subject": "2神农本草经",
+   "size": 30348132,
+   "pages": 160,
+   "has_text_layer": false,
+   "sha256": "5c498defa7fe168d338615ae8713c17f2d59b5a31e5fa6df1b21ef7dfb14ea1c"
+  },
+  {
+   "path": "3黄帝内经/24本人纪系列黄帝内经上册B5.pdf",
+   "name": "24本人纪系列黄帝内经上册B5.pdf",
+   "subject": "3黄帝内经",
+   "size": 66961949,
+   "pages": 156,
+   "has_text_layer": false,
+   "sha256": "8bae5712d17d2e03e5ea148032e8f7429f7f449e65fffe614be16c9804cb7718"
+  },
+  {
+   "path": "3黄帝内经/24本人纪系列黄帝内经下册B5.pdf",
+   "name": "24本人纪系列黄帝内经下册B5.pdf",
+   "subject": "3黄帝内经",
+   "size": 35488535,
+   "pages": 170,
+   "has_text_layer": true,
+   "sha256": "13b18535afd47c0602b00662eeba57fae85e297f52ba9b78ff4bc5d60be26cbf"
+  },
+  {
+   "path": "3黄帝内经/24本人纪系列黄帝内经中册B5.pdf",
+   "name": "24本人纪系列黄帝内经中册B5.pdf",
+   "subject": "3黄帝内经",
+   "size": 34193285,
+   "pages": 166,
+   "has_text_layer": false,
+   "sha256": "c96fe60f89928c9ab7094d3169fd59dc054487342293d484e4162ad9a209eba8"
+  },
+  {
+   "path": "3黄帝内经/24本人纪系列黄帝内经注解B5.pdf",
+   "name": "24本人纪系列黄帝内经注解B5.pdf",
+   "subject": "3黄帝内经",
+   "size": 34921998,
+   "pages": 184,
+   "has_text_layer": false,
+   "sha256": "14dd112732c772a6fe296f1c30956adf4b453f901c876c41f4442251a034dff5"
+  },
+  {
+   "path": "4伤寒论/24本人纪系列伤寒论上册B5.pdf",
+   "name": "24本人纪系列伤寒论上册B5.pdf",
+   "subject": "4伤寒论",
+   "size": 38119569,
+   "pages": 184,
+   "has_text_layer": true,
+   "sha256": "170549f2c12c33d395dee3051321aaaf236affaf83d87d54b55a9c1e903e524a"
+  },
+  {
+   "path": "4伤寒论/24本人纪系列伤寒论下册B5.pdf",
+   "name": "24本人纪系列伤寒论下册B5.pdf",
+   "subject": "4伤寒论",
+   "size": 45988883,
+   "pages": 190,
+   "has_text_layer": false,
+   "sha256": "168792e49f4e5eb44ee2625b6e422e996d77df51a5ab4063cc17e8021a13ff9c"
+  },
+  {
+   "path": "4伤寒论/24本人纪系列伤寒论注解B5.pdf",
+   "name": "24本人纪系列伤寒论注解B5.pdf",
+   "subject": "4伤寒论",
+   "size": 38840238,
+   "pages": 196,
+   "has_text_layer": false,
+   "sha256": "24515a9b0b17955f49b2c527457a5290bd0c7d5f2824b95e1c26ae373c41a3fa"
+  },
+  {
+   "path": "5金匮要略/24本人纪系列金匮上册B5.pdf",
+   "name": "24本人纪系列金匮上册B5.pdf",
+   "subject": "5金匮要略",
+   "size": 32614363,
+   "pages": 162,
+   "has_text_layer": false,
+   "sha256": "187ad8b41bd9f727a3328c9c116b2414914cc2d3a6aba56c6ad325e7503c05e7"
+  },
+  {
+   "path": "5金匮要略/24本人纪系列金匮下册B5.pdf",
+   "name": "24本人纪系列金匮下册B5.pdf",
+   "subject": "5金匮要略",
+   "size": 33325975,
+   "pages": 162,
+   "has_text_layer": false,
+   "sha256": "0cdbd6ed10fe47ac1afbe80f616796168dfbed4e4c4a660da73d679b97549afc"
+  },
+  {
+   "path": "5金匮要略/24本人纪系列金匮中册B5.pdf",
+   "name": "24本人纪系列金匮中册B5.pdf",
+   "subject": "5金匮要略",
+   "size": 32547170,
+   "pages": 156,
+   "has_text_layer": true,
+   "sha256": "ca3ef3cf96208f6cf509be2dd30ba2c832445b56f75153212e6c965a420aede7"
+  },
+  {
+   "path": "5金匮要略/24本人纪系列金匮注解B5.pdf",
+   "name": "24本人纪系列金匮注解B5.pdf",
+   "subject": "5金匮要略",
+   "size": 51625688,
+   "pages": 258,
+   "has_text_layer": false,
+   "sha256": "2f72eaa55b8651921e93f7a2b9d97fef4e572b91fb15180cbd899b61fc3e393b"
+  },
+  {
+   "path": "6天纪/倪海厦-天纪-人间道-打印稿.pdf",
+   "name": "倪海厦-天纪-人间道-打印稿.pdf",
+   "subject": "6天纪",
+   "size": 4517954,
+   "pages": 146,
+   "has_text_layer": true,
+   "sha256": "dbddd248eea899dbc5914c17f149f2fc555cb4d327443d03896f099b61b28c10"
+  },
+  {
+   "path": "6天纪/倪海厦-天纪-地脉道-打印稿.pdf",
+   "name": "倪海厦-天纪-地脉道-打印稿.pdf",
+   "subject": "6天纪",
+   "size": 678644,
+   "pages": 65,
+   "has_text_layer": true,
+   "sha256": "0e647df5eae6e36d766f9a4fc7e1566328e52f3a5db55d1388faee82c5b646ac"
+  },
+  {
+   "path": "6天纪/倪海厦-天纪-天机道-繁体竖版.pdf",
+   "name": "倪海厦-天纪-天机道-繁体竖版.pdf",
+   "subject": "6天纪",
+   "size": 20250140,
+   "pages": 82,
+   "has_text_layer": false,
+   "sha256": "95d1e66072d89af656d9fd0d4f086882280efbe233823b3fdcaca6d41bc0da59"
+  }
+ ]
+}

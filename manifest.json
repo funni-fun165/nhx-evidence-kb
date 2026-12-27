@@ -1,0 +1,111 @@
+{
+  "pdfs": [
+    {
+      "name": "倪海厦-天纪-天机道-打印稿.pdf",
+      "source_path": "天纪/天机道-教材.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 1219660,
+      "sha256": "ff060ee5c4abaf6fb037721be2e037f87bc4892458fa5bee0b0adbd3dcc12878"
+    },
+    {
+      "name": "倪海厦-人纪-黄帝内经-打印稿.pdf",
+      "source_path": "人纪/02-黄帝内经/讲义-倪海厦人纪系列之黄帝内经.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 1453219,
+      "sha256": "59b196e5ba36120ffaff9bc73e4fff9f508d30796be525acb0d7c27b58429111"
+    },
+    {
+      "name": "倪海厦-人纪-神农本草经-打印稿.pdf",
+      "source_path": "人纪/03-神农本草经/讲义-倪海厦人纪系列之神农本草经.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 1619483,
+      "sha256": "8159131c89a16427c4d981524a7035fb0fdd2d0b23888904ee58942567efe3c7"
+    },
+    {
+      "name": "倪海厦-人纪-神农本草经-视频同步文稿.pdf",
+      "source_path": "人纪/03-神农本草经/神农本草-视频同步文稿.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 2752155,
+      "sha256": "1c9772939232b0446177f0b8a47a8fa830187a722b82aa376c3b21526a74f7c6"
+    },
+    {
+      "name": "倪海厦-人纪-伤寒论-打印稿.pdf",
+      "source_path": "人纪/04-伤寒论/讲义-倪海厦人纪系列之伤寒论.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 2714484,
+      "sha256": "14f74c79021f533837e29a7d1e45e9e7b3c8d5d3d63db3ef9b3f6ddca2ffb9c0"
+    },
+    {
+      "name": "倪海厦-人纪-金匮要略-打印稿.pdf",
+      "source_path": "人纪/05-金匮要略/讲义-倪海厦人纪系列之金匮要略.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 2871497,
+      "sha256": "9ece46d46c90d78e1d399159988d4f96504c81c2dd5533ae5a3e3cda895bcbff"
+    },
+    {
+      "name": "倪海厦-地纪-01.pdf",
+      "source_path": "地纪/1.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 152254,
+      "sha256": "77a1e98af55b15fe965eeb8e52c6dfcf175bf6813e864eb1c286c8aa28d67fdf"
+    },
+    {
+      "name": "倪海厦-地纪-02.pdf",
+      "source_path": "地纪/2.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 142176,
+      "sha256": "cbd75cc3ee05488a2de5ac73769b76be4545739c28291368ddf1aa977c5e54b6"
+    },
+    {
+      "name": "倪海厦-地纪-03.pdf",
+      "source_path": "地纪/3.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 125672,
+      "sha256": "e7779a5ab594601b99cbe0eedafe9e3abb5d01f8b008e5718719f69481804ce6"
+    },
+    {
+      "name": "倪海厦-地纪-04.pdf",
+      "source_path": "地纪/4.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 123065,
+      "sha256": "6953a0f7cfc765a61eafbbc05ae768a6f7188012067b98f257551aa1ab00689b"
+    },
+    {
+      "name": "倪海厦-地纪-05.pdf",
+      "source_path": "地纪/5.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 149526,
+      "sha256": "7b8589a0e2402d21514e5a11f0a8ed237a82c6614f57c9f4c562a55d4486c781"
+    },
+    {
+      "name": "倪海厦-地纪-06.pdf",
+      "source_path": "地纪/6.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 148413,
+      "sha256": "c42f0e9bd1ccefcf98825a3e1a940b41829da8dc4e0f94e20e576adc04fed391"
+    },
+    {
+      "name": "倪海厦-地纪-07.pdf",
+      "source_path": "地纪/7.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 84057,
+      "sha256": "b763ede158444a094e566b4945afa0f9d1555a328d6bdf5821cfc61ee56f8e30"
+    },
+    {
+      "name": "倪海厦-地纪-08.pdf",
+      "source_path": "地纪/8.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 93787,
+      "sha256": "94a5a10797d0429e656bb9444324b7ab2900a0d816dd675fba5eb09bb6efd9b1"
+    },
+    {
+      "name": "倪海厦-人纪-针灸大成-打印稿.pdf",
+      "source_path": "人纪/01-针灸大成/倪海厦人纪系列之针灸教程.pdf",
+      "repo": "hoverfu/NiShiSanJi",
+      "bytes": 1846334,
+      "sha256": "9ee42f24f983656866117773687f0c0e69c9619482f11a5831cecac5792e3532"
+    }
+  ],
+  "updated": "2026-12-27",
+  "new_source_note": "2026-12-27 新增 1 个来自 hoverfu/NiShiSanJi 的倪师教材/地纪 PDF"
+}
